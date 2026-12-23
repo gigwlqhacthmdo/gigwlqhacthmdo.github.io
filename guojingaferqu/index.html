@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精AF二区一二_国精AF二区一二产品中心_国精AF二区一二解决方案</title>
+<meta name="description" content="国精AF二区一二专注精密制造与工业配套，提供国精AF二区一二产品选型、工艺方案与技术支持，服务长三角制造业客户。">
+<meta name="keywords" content="国精AF二区一二,国精AF二区一二产品,国精AF二区一二解决方案">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c6b;
+  --brand-dark:#0a3f4a;
+  --brand-light:#3fa4b3;
+  --accent:#d98a2b;
+  --ink:#16262b;
+  --ink-soft:#4b6167;
+  --line:#d8e4e6;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-alt{background:#fff;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-light);border-left:3px solid var(--accent);padding-left:.6em;margin-bottom:.7em;
+  font-weight:700;
+}
+.lead{font-size:1.08rem;color:var(--ink-soft);max-width:64ch;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-dark);}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.72rem;letter-spacing:.02em;
+}
+.nav-links{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0;}
+.nav-links a{color:var(--ink);font-size:.95rem;font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;}
+.nav-links a:hover,.nav-links a:focus,.nav-links a:active{border-bottom-color:var(--accent);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .8rem;font-size:.92rem;cursor:pointer;
+}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,var(--brand-dark) 0%,var(--brand) 55%,#12707f 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-10vw;top:-15vh;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(217,138,43,.28),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero p{color:#dceef0;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:2px solid transparent;transition:transform .18s ease,background .2s ease,color .2s ease;
+}
+.btn-primary{background:var(--accent);color:#1a1205;}
+.btn-primary:hover,.btn-primary:focus{background:#f0a245;text-decoration:none;transform:translateY(-2px);color:#1a1205;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);text-decoration:none;color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.7rem .8rem;}
+.hero-stats b{display:block;font-size:1.32rem;color:#ffd79b;}
+.hero-stats span{font-size:.8rem;color:#cfe6e9;}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(3,25,30,.45);}
+.hero-img img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* cards */
+.grid{display:grid;gap:1.3rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 40px rgba(15,92,107,.14);border-color:var(--brand-light);}
+.card h3{margin-top:.2em;}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:0;}
+.card .tag{font-size:.75rem;font-weight:700;color:var(--brand);background:#e6f2f4;border-radius:6px;padding:.18em .6em;display:inline-block;margin-bottom:.6rem;}
+.card-img{border-radius:10px;overflow:hidden;margin-bottom:.9rem;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:210px;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px;}
+.search-box button{
+  border:none;border-radius:999px;background:var(--brand);color:#fff;padding:.5rem 1.1rem;
+  cursor:pointer;font-weight:700;font-size:.88rem;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.92rem;padding:1rem 0;}
+.empty-tip.show{display:block;}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.9rem;font-weight:800;color:var(--brand-light);opacity:.55;letter-spacing:-.02em;
+}
+.step h3{font-size:1.05rem;}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split-img img{border-radius:var(--radius);object-fit:cover;aspect-ratio:5/4;width:100%;}
+.split ul{margin:0;padding-left:1.2rem;color:var(--ink-soft);}
+.split li{margin-bottom:.5rem;}
+
+/* article list */
+.art-list{display:grid;gap:1rem;}
+.art{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.art-head{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;flex-wrap:wrap;}
+.art h3{margin:0;font-size:1.12rem;}
+.art .date{font-size:.8rem;color:var(--ink-soft);white-space:nowrap;}
+.art p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+.art-extra{display:none;font-size:.92rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem;}
+.art.open .art-extra{display:block;}
+.art-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .85rem;font-size:.82rem;cursor:pointer;font-weight:600;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.mini-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a35d05;}
+.mini-btn.saved{background:#e6f2f4;border-color:var(--brand);color:var(--brand-dark);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:10px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8f9;}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px;}
+.faq-q span{color:var(--brand);font-weight:800;transition:transform .2s ease;}
+.faq-item.open .faq-q span{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* contact / cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#cfe6e9;margin-bottom:0;}
+.form-row{display:flex;flex-wrap:wrap;gap:.6rem;}
+.form-row input{
+  flex:1 1 180px;border:none;border-radius:999px;padding:.8rem 1.1rem;font-size:.92rem;color:var(--ink);
+}
+.form-row input:focus{outline:2px solid var(--accent);outline-offset:2px;}
+.form-note{font-size:.78rem;color:#a9cdd2;margin-top:.6rem;}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#c6dfe2;padding:2.6rem 0 1.4rem;margin-top:0;}
+.site-footer .grid-4{gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em;}
+.site-footer a{color:#c6dfe2;font-size:.9rem;}
+.site-footer a:hover{color:#ffd79b;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9fc0c5;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  transition:all .28s ease;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,35,40,.55);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal .close{
+  float:right;border:none;background:#eef5f6;border-radius:50%;width:32px;height:32px;
+  cursor:pointer;font-size:1rem;color:var(--ink-soft);
+}
+.back-top{
+  position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  display:none;place-items:center;z-index:100;box-shadow:0 8px 22px rgba(15,92,107,.4);
+}
+.back-top.show{display:grid;}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-img{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    display:none;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .nav-bar{position:relative;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{min-width:0;flex:1;}
+  .search-box{display:flex;width:100%;}
+  .filter-bar .search-box{flex:1 1 100%;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"国精AF二区一二",
+  "url":"https://www.guojing-af-erqu-yier.example/",
+  "description":"国精AF二区一二专注精密制造与工业配套，提供产品选型、工艺方案与技术支持。",
+  "foundingDate":"2012-05-18",
+  "address":{"@type":"PostalAddress","addressLocality":"苏州","addressRegion":"江苏","addressCountry":"CN"},
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+86-512-5555-0188","areasServed":"CN"},
+  "sameAs":["https://www.example.com/guojingaf"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国精AF二区一二",
+  "url":"https://www.guojing-af-erqu-yier.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guojing-af-erqu-yier.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="国精AF二区一二 首页">
+      <span class="mark">国精</span>
+      <span>国精AF二区一二</span>
+    </a>
+
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">产品概览</a></li>
+        <li><a href="#catalog">选型中心</a></li>
+        <li><a href="#process">工艺流程</a></li>
+        <li><a href="#insights">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">精密制造 · 工业配套</span>
+        <h1>国精AF二区一二：稳定可靠的精密工业配套体系</h1>
+        <p>国精AF二区一二围绕高精度加工与工业配套需求，建立从材料筛选、工艺设计到批量交付的完整链路。我们服务于长三角地区的电子装配、自动化设备与精密仪器制造企业，用可追溯的过程管理，帮助客户把不确定性提前消化在设计阶段。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#catalog">查看产品选型</a>
+          <a class="btn btn-ghost" href="#contact">获取技术支持</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>14 年</b><span>行业深耕经验</span></div>
+          <div><b>320+</b><span>合作制造客户</span></div>
+          <div><b>±0.005mm</b><span>稳定加工公差</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=1000&q=70" alt="国精AF二区一二精密加工车间的自动化设备运行场景" loading="eager" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="section" id="overview">
+    <div class="wrap">
+      <span class="eyebrow">品牌概览</span>
+      <h2>为什么制造企业选择国精AF二区一二</h2>
+      <p class="lead">国精AF二区一二不是单一零件的供应方，而是把设计、试制、量产三段打通的技术型配套伙伴。我们相信，稳定的品质来自明确的标准，而不是事后检验。</p>
+
+      <div class="grid grid-3" style="margin-top:1.8rem;">
+        <article class="card">
+          <span class="tag">过程可控</span>
+          <h3>全流程数据留档</h3>
+          <p>国精AF二区一二对每一批次建立独立的工艺档案，包含材料炉号、设备编号、检测记录与操作人员信息，出现问题可在两小时内定位到具体工序。</p>
+        </article>
+        <article class="card">
+          <span class="tag">交付稳定</span>
+          <h3>柔性排产与备料</h3>
+          <p>针对小批量多批次订单，国精AF二区一二配置了公共备料池，常用规格提前入库，常规订单从确认到出货平均压缩至 7 个工作日以内。</p>
+        </article>
+        <article class="card">
+          <span class="tag">技术响应</span>
+          <h3>工程师前置介入</h3>
+          <p>在图纸评审阶段，国精AF二区一二的技术团队会主动提出工艺替代建议，协助客户降低加工成本，避免量产阶段出现难以返工的结构问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section class="section section-alt" id="catalog">
+    <div class="wrap">
+      <span class="eyebrow">选型中心</span>
+      <h2>国精AF二区一二产品分类与快速筛选</h2>
+      <p class="lead">根据应用场景与精度要求，国精AF二区一二的产品线分为四大方向。您可以通过标签筛选或关键词搜索，快速定位适合的方案。</p>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="precision" aria-pressed="false">精密结构件</button>
+        <button class="chip" data-filter="module" aria-pressed="false">功能模块</button>
+        <button class="chip" data-filter="fixture" aria-pressed="false">工装夹具</button>
+        <button class="chip" data-filter="service" aria-pressed="false">技术服务</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="输入产品名称或关键词" aria-label="搜索国精AF二区一二产品">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card catalog-card" data-cat="precision" data-key="精密 结构件 铝合金 轴类 国精AF二区一二">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="国精AF二区一二精密结构件加工成品展示" loading="lazy" width="800" height="500"></div>
+          <span class="tag">精密结构件</span>
+          <h3>高精度轴类与壳体</h3>
+          <p>适用于自动化设备的传动轴、精密壳体与定位件，国精AF二区一二采用多工序复合加工，保证同轴度与表面粗糙度的一致性。</p>
+        </article>
+
+        <article class="card catalog-card" data-cat="precision" data-key="精密 结构件 不锈钢 薄壁件">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=70" alt="国精AF二区一二不锈钢薄壁结构件精密加工细节" loading="lazy" width="800" height="500"></div>
+          <span class="tag">精密结构件</span>
+          <h3>薄壁不锈钢组件</h3>
+          <p>针对易变形的薄壁结构，国精AF二区一二设计专用支撑工装与低温切削参数，将形变控制在客户装配公差的允许范围内。</p>
+        </article>
+
+        <article class="card catalog-card" data-cat="module" data-key="功能模块 驱动 定位 模组">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="国精AF二区一二功能模块与定位模组组装现场" loading="lazy" width="800" height="500"></div>
+          <span class="tag">功能模块</span>
+          <h3>定位与驱动模组</h3>
+          <p>国精AF二区一二将分散的零件整合为即插即用的功能模块，减少客户现场的装配环节，同时提供标准化接口与安装孔位。</p>
+        </article>
+
+        <article class="card catalog-card" data-cat="module" data-key="功能模块 传感 检测 组件">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="国精AF二区一二传感检测组件产线检测环节" loading="lazy" width="800" height="500"></div>
+          <span class="tag">功能模块</span>
+          <h3>检测与传感组件</h3>
+          <p>面向在线检测场景，国精AF二区一二提供结构、支架与信号传输组件的整套配套，减少客户在多供应商之间的协调成本。</p>
+        </article>
+
+        <article class="card catalog-card" data-cat="fixture" data-key="工装 夹具 定位 治具">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=800&q=70" alt="国精AF二区一二定制工装夹具在机床上的装夹状态" loading="lazy" width="800" height="500"></div>
+          <span class="tag">工装夹具</span>
+          <h3>定制化工装与夹具</h3>
+          <p>国精AF二区一二根据客户产线的节拍与人工习惯设计夹具，强调重复定位精度与装拆效率，帮助产线减少换线停机时间。</p>
+        </article>
+
+        <article class="card catalog-card" data-cat="service" data-key="技术 服务 工艺 评审 咨询">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=70" alt="国精AF二区一二工程师团队进行工艺评审会议" loading="lazy" width="800" height="500"></div>
+          <span class="tag">技术服务</span>
+          <h3>工艺评审与优化</h3>
+          <p>国精AF二区一二提供图纸可制造性评审、材料替代建议与小批量试制验证，帮助客户在正式投产前完成关键风险排查。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">未找到匹配的国精AF二区一二产品，请尝试更换关键词或重置筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <span class="eyebrow">工艺流程</span>
+      <h2>国精AF二区一二的四步交付流程</h2>
+      <p class="lead">从需求沟通到批量交付，国精AF二区一二把复杂的制造过程拆解为四个可追踪的阶段，每个阶段都有明确的交付物与确认节点。</p>
+
+      <div class="steps" style="margin-top:1.8rem;">
+        <div class="step">
+          <h3>需求确认</h3>
+          <p>收集图纸、公差要求、使用环境与批量计划，国精AF二区一二在 48 小时内给出初步工艺可行性与报价建议。</p>
+        </div>
+        <div class="step">
+          <h3>工艺设计</h3>
+          <p>确定材料、设备、夹具与检测方式，形成书面工艺方案，并就关键尺寸的风险点与客户逐条确认。</p>
+        </div>
+        <div class="step">
+          <h3>试制验证</h3>
+          <p>小批量试制后提供检测报告与实物样品，国精AF二区一二配合客户完成装配验证，必要时进行参数微调。</p>
+        </div>
+        <div class="step">
+          <h3>批量交付</h3>
+          <p>按排产计划分批交付，随货提供批次追溯信息，并保留完整工艺档案以备后期返单或变更使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT: material & quality -->
+  <section class="section section-alt">
+    <div class="wrap split">
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=70" alt="国精AF二区一二材料检验与质量管理实验室" loading="lazy" width="900" height="720">
+      </div>
+      <div>
+        <span class="eyebrow">品质体系</span>
+        <h2>国精AF二区一二如何守住稳定品质</h2>
+        <p>精密制造中最常见的损失，往往不是设备不够好，而是标准不统一。国精AF二区一二把品质管理的重点前移到材料与首件环节，减少批量返工带来的时间与成本浪费。</p>
+        <ul>
+          <li><strong>材料入厂检验：</strong>国精AF二区一二对金属材料进行成分与硬度核查，保留炉号与供应商批次信息。</li>
+          <li><strong>首件全尺寸确认：</strong>每批次加工前完成首件全尺寸测量，经客户或用例确认后再进入批量生产。</li>
+          <li><strong>过程抽检机制：</strong>按工序节点设置抽检频次，异常数据触发停机复核，避免缺陷延续到下游工序。</li>
+          <li><strong>出货前复检：</strong>国精AF二区一二对关键尺寸与外观进行二次确认，并随货提供检测记录摘要。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="section" id="insights">
+    <div class="wrap">
+      <span class="eyebrow">行业观察</span>
+      <h2>国精AF二区一二的行业观察与动态</h2>
+      <p class="lead">我们整理了近期与精密制造、工业配套相关的观察与资讯，帮助客户了解行业节奏与选型趋势。点击“展开详情”可查看国精AF二区一二的完整观点。</p>
+
+      <div class="art-list" style="margin-top:1.6rem;">
+        <article class="art">
+          <div class="art-head">
+            <h3>精密制造需求变化：从大批量走向多品种小批量</h3>
+            <span class="date">2026-11-26</span>
+          </div>
+          <p>越来越多的制造企业开始把订单拆小、把交期拉近，这对配套方的柔性能力提出了更高要求。</p>
+          <div class="art-extra">国精AF二区一二在处理多品种小批量订单时，主要依靠公共备料池与快速换型工装来压缩准备时间。我们建议客户在年度规划阶段提前共享产品族的规格分布，这样备料池的命中率可以显著提高，交期也更容易预测。</div>
+          <div class="art-actions">
+            <button class="mini-btn" data-like>点赞 <b>28</b></button>
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-expand>展开详情</button>
+          </div>
+        </article>
+
+        <article class="art">
+          <div class="art-head">
+            <h3>薄壁件加工中的形变控制：几个被忽视的细节</h3>
+            <span class="date">2026-11-12</span>
+          </div>
+          <p>薄壁结构件的形变并不完全来自切削力，装夹方式与材料内应力同样关键。</p>
+          <div class="art-extra">国精AF二区一二在实践中发现，采用分布式柔性支撑夹具，并配合粗精加工分离的工序安排，可以明显降低薄壁件的尺寸漂移。此外，来料状态的一致性同样重要，同一结构件尽量使用同批材料，能减少批次间的性能差异。</div>
+          <div class="art-actions">
+            <button class="mini-btn" data-like>点赞 <b>41</b></button>
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-expand>展开详情</button>
+          </div>
+        </article>
+
+        <article class="art">
+          <div class="art-head">
+            <h3>工装夹具设计：效率与精度如何平衡</h3>
+            <span class="date">2026-10-30</span>
+          </div>
+          <p>夹具设计常被简化为“把零件固定住”，但真正影响产线效率的是装夹时间与重复定位精度。</p>
+          <div class="art-extra">国精AF二区一二在设计夹具时，会与产线操作人员共同确认装夹动作顺序，优先减少弯腰与二次调整。对于高精度要求场景，则通过定位销与限位块的组合保证重复定位精度，必要时增加快换结构以缩短换线时间。</div>
+          <div class="art-actions">
+            <button class="mini-btn" data-like>点赞 <b>19</b></button>
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-expand>展开详情</button>
+          </div>
+        </article>
+
+        <article class="art">
+          <div class="art-head">
+            <h3>工业配套中的文档管理：被低估的成本项</h3>
+            <span class="date">2026-10-08</span>
+          </div>
+          <p>图纸版本混乱、检测记录缺失，往往在返工或质量追溯时才暴露成本。</p>
+          <div class="art-extra">国精AF二区一二为每一批次建立独立档案，把材料、设备、检测与人员信息关联到同一编号。对客户来说，这意味着后期返单或设计变更时，可以快速找回原始参数，减少重复试错的时间成本。</div>
+          <div class="art-actions">
+            <button class="mini-btn" data-like>点赞 <b>33</b></button>
+            <button class="mini-btn" data-save>收藏</button>
+            <button class="mini-btn" data-expand>展开详情</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于国精AF二区一二的高频疑问</h2>
+      <p class="lead">以下问题整理自客户在选型与技术沟通中最常提到的话题，点击问题即可展开查看说明。</p>
+
+      <div style="margin-top:1.4rem;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精AF二区一二的最小起订量是多少？<span>+</span></button>
+          <div class="faq-a">国精AF二区一二对常规规格支持小批量试制与单件打样，具体数量取决于材料备料情况与工艺复杂度。一般结构件建议不少于 20 件，功能模块与工装夹具可按单套起订，方便客户先行验证再决定批量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交图纸并获得国精AF二区一二的报价？<span>+</span></button>
+          <div class="faq-a">您可以通过本页面的联系表单留下需求，或直接发送二维图纸及三维模型。国精AF二区一二会在收到资料后的两个工作日内给出工艺可行性反馈与初步报价，如涉及特殊材料会一并说明采购周期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精AF二区一二的交期一般需要多久？<span>+</span></button>
+          <div class="faq-a">常规材料与常规工艺条件下，国精AF二区一二的平均交期约为 7 至 15 个工作日。若涉及特殊表面处理、长周期材料采购或结构较复杂的功能模块，交期会相应延长，报价阶段会明确告知。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">加工过程中出现尺寸偏差如何处理？<span>+</span></button>
+          <div class="faq-a">国精AF二区一二会在首件确认与过程抽检环节提前发现偏差，并暂停批量生产进行复核。若已交付批次出现异常，客户可凭批次编号提出追溯请求，我们会在核实后给出返修、补货或工艺调整方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持图纸保密与信息隔离？<span>+</span></button>
+          <div class="faq-a">可以。国精AF二区一二对客户图纸实行单独的权限管理，仅项目相关工程师可访问，并可依客户要求签署保密协议。工艺档案中的图纸版本也会与项目编号绑定，避免外泄与混用。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>与国精AF二区一二工程师直接沟通</h2>
+          <p>告诉我们您的精度要求、批量计划与使用场景，国精AF二区一二会在两个工作日内回复可行性与初步方案。也欢迎预约到厂参观，实地了解我们的设备与检测条件。</p>
+        </div>
+        <div>
+          <form class="form-row" id="contactForm" novalidate>
+            <input type="text" id="contactName" placeholder="您的称呼" aria-label="您的称呼" required>
+            <input type="email" id="contactEmail" placeholder="联系邮箱" aria-label="联系邮箱" required>
+            <button class="btn btn-primary" type="submit" style="flex:1 1 100%;">提交需求</button>
+          </form>
+          <p class="form-note">提交即表示您同意国精AF二区一二就本次咨询与您联系，我们不会将信息用于其他用途。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="grid grid-4">
+      <div>
+        <h3>国精AF二区一二</h3>
+        <p style="font-size:.9rem;">专注精密制造与工业配套，为制造企业提供从工艺评审到批量交付的一体化支持。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#catalog">国精AF二区一二选型中心</a></li>
+          <li><a href="#process">交付流程</a></li>
+          <li><a href="#insights">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <ul>
+          <li><a href="#catalog">精密结构件</a></li>
+          <li><a href="#catalog">功能模块配套</a></li>
+          <li><a href="#catalog">定制工装夹具</a></li>
+          <li><a href="#catalog">工艺技术服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>电话：0512-5555-0188</li>
+          <li>邮箱：service@guojingaf.example</li>
+          <li>地址：江苏省苏州市吴中区智能制造园区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精AF二区一二 保留所有权利</span>
+      <span>国精AF二区一二 · 精密制造与工业配套方案供应商</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.catalog-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var kwOk = !kw || (card.dataset.key + ' ' + card.textContent).toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选国精AF二区一二产品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 文章：点赞 / 收藏 / 展开 */
+  document.querySelectorAll('.art').forEach(function(art){
+    var likeBtn = art.querySelector('[data-like]');
+    var saveBtn = art.querySelector('[data-save]');
+    var expandBtn = art.querySelector('[data-expand]');
+
+    likeBtn.addEventListener('click', function(){
+      var numEl = likeBtn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        showToast('感谢点赞，已记录您的支持');
+      } else {
+        numEl.textContent = n - 1;
+        showToast('已取消点赞');
+      }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      if(saveBtn.classList.toggle('saved')){
+        saveBtn.textContent = '已收藏';
+        showToast('已收藏该条国精AF二区一二观察');
+      } else {
+        saveBtn.textContent = '收藏';
+        showToast('已取消收藏');
+      }
+    });
+
+    expandBtn.addEventListener('click', function(){
+      var open = art.classList.toggle('open');
+      expandBtn.textContent = open ? '收起详情' : '展开详情';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 联系表单 */
+  var contactForm = document.getElementById('contactForm');
+  var modalMask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) modalMask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modalMask.classList.remove('show'); });
+
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('contactName').value.trim();
+    var email = document.getElementById('contactEmail').value.trim();
+    if(!name || !email || email.indexOf('@') === -1){
+      openModal('信息不完整', '请填写您的称呼与有效的联系邮箱，国精AF二区一二的工程师需要这些信息才能与您取得联系。');
+      return;
+    }
+    openModal('需求已提交', '感谢您的咨询，' + name + '。国精AF二区一二技术团队将在两个工作日内通过 ' + email + ' 与您联系，并给出初步工艺可行性与报价建议。');
+    contactForm.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
