@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天天看看影院官网_在线观影平台_高清影视资源</title>
+<meta name="description" content="天天看看影院官网提供高清电影、剧集、综艺在线观看，片库丰富、更新及时、播放流畅，支持多端访问与个性化推荐。">
+<meta name="keywords" content="天天看看影院官网,在线观影,高清影视,电影剧集,影视资源,观影平台">
+<meta name="theme-color" content="#0b1e3a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e8404a;
+  --brand-dark:#b91f2c;
+  --brand-soft:#fdecee;
+  --ink:#0b1e3a;
+  --ink-2:#1c3355;
+  --muted:#5b6b82;
+  --line:#dfe6f0;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,30,58,.09);
+  --shadow-lg:0 18px 46px rgba(11,30,58,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:.2px}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* ============ 顶部条 ============ */
+.topbar{background:var(--ink);color:#cbd8ea;font-size:.82rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:space-between;align-items:center;padding:.5rem 0}
+.topbar b{color:#fff;font-weight:600}
+
+/* ============ 头部导航 ============ */
+.header{position:sticky;top:0;z-index:90;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;gap:1rem;padding:.75rem 0;min-height:66px}
+.logo{display:flex;align-items:center;gap:.6rem;font-size:1.22rem;font-weight:800;letter-spacing:.4px;color:var(--ink);flex-shrink:0}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand),#ff7a55);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(232,64,74,.34);
+}
+.logo span i{font-style:normal;color:var(--brand)}
+.logo small{display:block;font-size:.66rem;color:var(--muted);font-weight:500;letter-spacing:2px}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;align-items:center}
+.nav a{padding:.5rem .8rem;border-radius:9px;font-size:.94rem;font-weight:500;color:var(--ink-2);transition:background .2s,color .2s}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav a.active{background:var(--brand);color:#fff}
+.head-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:10px;font-size:.92rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(232,64,74,.28)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink-2);background:#fff}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);place-items:center;background:#fff}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .22s}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ============ 英雄区 ============ */
+.hero{position:relative;color:#eaf1fb;background:linear-gradient(150deg,#081729 0%,#12325a 55%,#1d4a7d 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 18%,rgba(232,74,84,.42),transparent 52%),radial-gradient(circle at 12% 88%,rgba(63,132,214,.30),transparent 56%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3.6rem}
+.hero-tag{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:1.6px;color:#ffd0d4;border:1px solid rgba(255,208,212,.42);padding:.32rem .82rem;border-radius:99px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.85rem,3.6vw,2.85rem);color:#fff;font-weight:800}
+.hero h1 em{font-style:normal;color:#ff8a94}
+.hero p.lead{font-size:clamp(.95rem,1.25vw,1.06rem);color:#c4d5ea;margin-top:1rem;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;font-weight:800;line-height:1.2}
+.hero-stats div span{font-size:.8rem;color:#9eb6d3}
+.hero-poster{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16);aspect-ratio:16/10}
+.hero-poster img{width:100%;height:100%;object-fit:cover}
+.hero-poster figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1.2rem;background:linear-gradient(transparent,rgba(5,15,28,.92));font-size:.86rem;color:#e2ecf9}
+.hero-poster figcaption b{display:block;font-size:1rem;color:#fff;margin-bottom:.15rem}
+
+/* ============ 通用区块 ============ */
+section{scroll-margin-top:82px}
+.section{padding:3.4rem 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:2.4px;color:var(--brand);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.95rem);margin:.5rem 0 .7rem}
+.sec-head p{color:var(--muted);font-size:.98rem;margin:0}
+
+/* ============ 筛选 / 搜索 ============ */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.35rem .35rem .35rem .9rem;min-width:min(320px,100%);flex:1 1 280px}
+.search-box input{border:0;outline:0;flex:1;font-size:.94rem;padding:.45rem 0;color:var(--ink);background:transparent}
+.search-box button{background:var(--ink);color:#fff;padding:.5rem .95rem;border-radius:9px;font-size:.86rem;font-weight:600}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.45rem 1rem;border-radius:99px;border:1px solid var(--line);background:#fff;font-size:.86rem;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(232,64,74,.24)}
+.chip:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+.result-note b{color:var(--brand-dark)}
+
+/* ============ 影视卡片网格 ============ */
+.grid-films{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:1.2rem}
+.film{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.film:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f0c9cd}
+.film:focus-within{box-shadow:0 0 0 3px rgba(232,64,74,.28)}
+.film-thumb{position:relative;aspect-ratio:3/4;background:#e8eef7;overflow:hidden}
+.film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.film:hover .film-thumb img{transform:scale(1.06)}
+.film-score{position:absolute;top:.6rem;left:.6rem;background:rgba(255,255,255,.94);color:var(--brand-dark);font-weight:800;font-size:.8rem;padding:.15rem .5rem;border-radius:7px}
+.film-body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.film-body h3{font-size:1rem;font-weight:700}
+.film-body h3 a:hover{color:var(--brand-dark)}
+.film-meta{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.35rem .6rem}
+.film-desc{font-size:.84rem;color:var(--muted);line-height:1.6;flex:1}
+.film-actions{display:flex;gap:.4rem;margin-top:.5rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.8rem;font-weight:600;
+  padding:.36rem .62rem;border-radius:8px;border:1px solid var(--line);color:var(--ink-2);background:#fff;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn[data-on="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* ============ 特色三栏 ============ */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;transition:.22s}
+.feature:hover{border-color:#f0c9cd;box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature .num{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand)}
+.feature h3{font-size:1.08rem;margin:.55rem 0 .55rem}
+.feature p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* ============ 图文分栏 ============ */
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:2.2rem;align-items:center}
+.split-reverse .split-media{order:2}
+.split-media{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:4/3;background:#dfe8f4}
+.split-media img{width:100%;height:100%;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,2.2vw,1.8rem);margin-bottom:.9rem}
+.split p{color:#3a4d68;font-size:.96rem}
+.mini-list{display:grid;gap:.7rem;margin-top:1.2rem}
+.mini-list li{display:flex;gap:.65rem;font-size:.92rem;color:var(--ink-2)}
+.mini-list li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand);margin-top:.62rem;flex-shrink:0}
+
+/* ============ 时间线 / 资讯 ============ */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column;gap:.6rem;transition:.22s}
+.news:hover{box-shadow:var(--shadow);border-color:#f0c9cd;transform:translateY(-4px)}
+.news time{font-size:.78rem;color:var(--brand-dark);font-weight:700;letter-spacing:.6px}
+.news h3{font-size:1.02rem}
+.news p{font-size:.88rem;color:var(--muted);margin:0;flex:1}
+.news-link{font-size:.85rem;font-weight:700;color:var(--brand-dark)}
+.news-link:hover{text-decoration:underline}
+
+/* ============ 数据条 ============ */
+.stats-band{background:linear-gradient(120deg,#102a4a,#1d4a7d);color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.6rem;text-align:center;box-shadow:var(--shadow-lg)}
+.stats-band strong{display:block;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;color:#ffd7da}
+.stats-band span{font-size:.86rem;color:#b9cde6}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item:hover{border-color:#f0c9cd}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;text-align:left}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;line-height:1;transition:transform .22s}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;font-size:.9rem;color:var(--muted);border-top:1px solid var(--line);padding-top:1rem}
+.faq-item.open .faq-a{display:block}
+
+/* ============ CTA ============ */
+.cta{background:#fff;border:1px solid var(--line);border-radius:20px;padding:2.4rem;display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;box-shadow:var(--shadow)}
+.cta h2{font-size:clamp(1.3rem,2.2vw,1.7rem)}
+.cta p{color:var(--muted);margin:.5rem 0 0;font-size:.94rem}
+
+/* ============ 页脚 ============ */
+.footer{background:#081729;color:#9fb5d1;padding:2.8rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.footer h4{color:#fff;font-size:.95rem;margin-bottom:.85rem}
+.footer a:hover{color:#ff9aa2}
+.footer ul{display:grid;gap:.5rem}
+.footer .brand-line{color:#c9dbef;font-size:.86rem;line-height:1.8;max-width:26em;margin:.7rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem;color:#7e96b4}
+
+/* ============ 悬浮控件 ============ */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;display:grid;place-items:center;font-size:1rem;z-index:80;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;
+}
+.totop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.totop:hover{background:var(--brand)}
+.totop:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+
+/* ============ Toast / Dialog ============ */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.75rem 1.3rem;border-radius:12px;font-size:.88rem;font-weight:600;z-index:120;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+dialog{border:0;border-radius:18px;padding:0;max-width:min(560px,92vw);box-shadow:var(--shadow-lg);background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(8,23,41,.55);backdrop-filter:blur(3px)}
+.dlg-head{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 1.3rem;border-bottom:1px solid var(--line)}
+.dlg-head h3{font-size:1.05rem}
+.dlg-close{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);font-size:1.05rem;line-height:1;color:var(--muted)}
+.dlg-close:hover{border-color:var(--brand);color:var(--brand-dark)}
+.dlg-body{padding:1.2rem 1.3rem;font-size:.92rem;color:#3a4d68}
+.dlg-body p:last-child{margin-bottom:0}
+.dlg-body label{display:block;font-weight:600;font-size:.86rem;margin:.9rem 0 .3rem;color:var(--ink-2)}
+.dlg-body input,.dlg-body textarea,.dlg-body select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font-size:.9rem;font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.dlg-body textarea{min-height:96px;resize:vertical}
+.dlg-body input:focus,.dlg-body textarea:focus,.dlg-body select:focus{outline:2px solid rgba(232,64,74,.5);border-color:var(--brand)}
+.dlg-foot{padding:0 1.3rem 1.3rem;display:flex;gap:.7rem;justify-content:flex-end}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .hero-poster{order:-1;aspect-ratio:16/9}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .split-reverse .split-media{order:0}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .burger{display:grid}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav a{display:block;padding:.75rem .8rem}
+  .head-actions .btn-ghost{display:none}
+  .header .wrap{position:relative}
+  .tools{flex-direction:column;align-items:stretch}
+  .chip{padding:.42rem .85rem;font-size:.83rem}
+  .grid-films{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.9rem}
+  .film-body{padding:.7rem .75rem .85rem}
+  .film-body h3{font-size:.92rem}
+  .film-desc{font-size:.8rem}
+  .stats-band{padding:1.6rem;gap:1.1rem}
+  .cta{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .section{padding:2.4rem 0}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (max-width:420px){
+  .grid-films{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}
+  .hero-stats{gap:1.1rem}
+  .logo{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天天看看影院官网",
+  "url":"https://www.tiantiankankan.example.com/",
+  "description":"天天看看影院官网是在线观影平台，提供高清电影、剧集、综艺与纪录片观看，片库持续更新，支持多端访问与个性化推荐。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tiantiankankan.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"天天看看影院",
+    "logo":"https://www.tiantiankankan.example.com/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#films">跳过导航，直达片库</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>片库每日更新 <b>120+</b> 部 · 支持 4K 修复与多语字幕</span>
+    <span>服务时间 <b>00:00 - 24:00</b> · 客服响应约 <b>5 分钟</b></span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="天天看看影院官网首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      <span>天天看看<i>影院</i>官网<small>TTKK CINEMA</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#films" class="active">片库精选</a></li>
+        <li><a href="#play">观影体验</a></li>
+        <li><a href="#quality">内容品质</a></li>
+        <li><a href="#news">影讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-ghost" href="#faq">使用帮助</a>
+      <a class="btn btn-primary" href="#films">立即观影</a>
+      <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="nav"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= 英雄区 ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="hero-tag">TIANTIANKANKAN · 在线观影平台</span>
+        <h1 id="hero-title">天天看看影院官网：<em>高清影视资源</em>随手可看，好片不等待</h1>
+        <p class="lead">每天想看的电影、剧集、综艺与纪录片，都在这里。天天看看影院整理清晰分类、更新及时、播放稳定的片库，让你从打开页面到进入正片，只需十几秒。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#films">进入片库选片</a>
+          <a class="btn btn-ghost" href="#play" style="background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.34)">了解播放体验</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18,600+</strong><span>在架影视条目</span></div>
+          <div><strong>4K / HDR</strong><span>高清画质标准</span></div>
+          <div><strong>9 端</strong><span>手机电视全适配</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="天天看看影院官网首页展示的巨幕影院座位与放映灯光的观影场景" width="1200" height="750" loading="eager">
+        <figcaption>
+          <b>今日主推 · 巨幕客厅</b>
+          从片库到播放全程无跳转，观影记录跨设备同步。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= 片库精选 ================= -->
+  <section class="section" id="films" aria-labelledby="films-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选片库</span>
+        <h2 id="films-title">按类型快速找到今天想看的片子</h2>
+        <p>片库按影片类型与年份持续整理，支持关键词检索与标签筛选。以下内容由编辑组每日挑选，涵盖剧情长片、系列剧、纪实与家庭动画等方向，适合不同时段与不同陪伴的人。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box" role="search">
+          <label for="q" style="position:absolute;left:-9999px">搜索片名或类型</label>
+          <input type="search" id="q" placeholder="搜索片名、题材或关键词，例如：冒险、家庭、纪实…" autocomplete="off">
+          <button type="button" id="qBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="影片标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-tag="剧集" aria-pressed="false">剧集</button>
+          <button class="chip" data-tag="纪实" aria-pressed="false">纪实</button>
+          <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="chip" data-tag="动作" aria-pressed="false">动作</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote">当前共展示 <b>9</b> 部精选内容，可按标签或关键词继续筛选。</p>
+
+      <div class="grid-films" id="filmGrid">
+
+        <article class="film" data-tag="剧情" data-title="雨季过后 剧情 家庭 亲情">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=60" alt="剧情电影《雨季过后》的雨夜街景剧照，暖色路灯映在积水路面" width="600" height="800" loading="lazy">
+            <span class="film-score">9.1</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">雨季过后</a></h3>
+            <p class="film-meta"><span>剧情长片</span><span>2024</span><span>118 分钟</span></p>
+            <p class="film-desc">一段被雨水拉长的家庭记忆，平静叙述中藏着克制的温柔，适合安静的深夜独自观看。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>328</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="剧集" data-title="第七号风眼 剧集 悬疑 群像">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=60" alt="悬疑剧集《第七号风眼》中氛围浓厚的室内走廊画面" width="600" height="800" loading="lazy">
+            <span class="film-score">8.8</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">第七号风眼</a></h3>
+            <p class="film-meta"><span>剧集</span><span>12 集</span><span>周更</span></p>
+            <p class="film-desc">气象站里的七个人，一场台风带来的倒计时。节奏紧凑，适合一次连看三集的周末。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>271</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="纪实" data-title="山线漫游 纪实 旅行 自然">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=60" alt="纪实影片《山线漫游》中的雾中山脊与晨光景色" width="600" height="800" loading="lazy">
+            <span class="film-score">9.3</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">山线漫游</a></h3>
+            <p class="film-meta"><span>纪实</span><span>6 集</span><span>4K</span></p>
+            <p class="film-desc">跟随巡线员走完十二座山，记录一条老铁路的四季与人情，画面干净，声音层次丰富。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>512</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="动画" data-title="云上邮局 动画 家庭 治愈">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=60" alt="家庭动画《云上邮局》的柔和云层与放映光影画面" width="600" height="800" loading="lazy">
+            <span class="film-score">8.6</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">云上邮局</a></h3>
+            <p class="film-meta"><span>动画</span><span>95 分钟</span><span>合家欢</span></p>
+            <p class="film-desc">一封寄错的信，把小镇的夏天串了起来。画面配色舒服，适合与家人一起看。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>196</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="动作" data-title="夜行线 动作 都市 追逃">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=60" alt="动作电影《夜行线》中城市夜晚的霓虹街道与奔跑剪影" width="600" height="800" loading="lazy">
+            <span class="film-score">8.4</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">夜行线</a></h3>
+            <p class="film-meta"><span>动作</span><span>2025</span><span>106 分钟</span></p>
+            <p class="film-desc">一条夜间公交跑出城市的边界，动作设计干净利落，剪辑节奏适合大屏播放。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>243</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="剧情" data-title="旧胶片日记 剧情 年代 电影">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=60" alt="剧情电影《旧胶片日记》中的老式放映机与胶片盘特写" width="600" height="800" loading="lazy">
+            <span class="film-score">8.9</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">旧胶片日记</a></h3>
+            <p class="film-meta"><span>剧情</span><span>2023</span><span>124 分钟</span></p>
+            <p class="film-desc">一位放映员的三十年，用胶片串起小城的变化。修复版本保留了颗粒感，适合怀旧观影。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>407</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="剧集" data-title="合租时代 剧集 都市 轻喜剧">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=60" alt="都市轻喜剧《合租时代》中的客厅沙发与暖色灯光场景" width="600" height="800" loading="lazy">
+            <span class="film-score">8.2</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">合租时代</a></h3>
+            <p class="film-meta"><span>剧集</span><span>24 集</span><span>已完结</span></p>
+            <p class="film-desc">四个人、一间老房子与一年的琐碎日常，台词轻松，吃饭时看一集很合适。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>158</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="纪实" data-title="片场之外 纪实 幕后 制作">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=60" alt="纪实影片《片场之外》记录的摄像机与灯架幕后工作场景" width="600" height="800" loading="lazy">
+            <span class="film-score">9.0</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">片场之外</a></h3>
+            <p class="film-meta"><span>纪实</span><span>4 集</span><span>幕后</span></p>
+            <p class="film-desc">灯光、场记、美术与收音，一部片子背后的二十个工种，适合对影视制作感兴趣的观众。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>364</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-tag="动画" data-title="风筝与海 动画 成长 音乐">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=60" alt="动画电影《风筝与海》的片场投影与幕布画面，光线柔和" width="600" height="800" loading="lazy">
+            <span class="film-score">8.7</span>
+          </div>
+          <div class="film-body">
+            <h3><a href="#films">风筝与海</a></h3>
+            <p class="film-meta"><span>动画</span><span>88 分钟</span><span>青春</span></p>
+            <p class="film-desc">海边小镇的两个少年，用一只风筝约定去看更远的世界。配乐是这部片子的另一条主角线。</p>
+            <div class="film-actions">
+              <button class="icon-btn js-like" type="button" aria-pressed="false"><span aria-hidden="true">♡</span> 想看 <b>219</b></button>
+              <button class="icon-btn js-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 观影体验 ================= -->
+  <section class="section section-alt" id="play" aria-labelledby="play-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影体验</span>
+        <h2 id="play-title">从打开到正片，只保留必要步骤</h2>
+        <p>天天看看影院官网把复杂的入口压缩成清楚的路径：选片、点播、继续看。播放器默认开启清晰度自适应与字幕记忆，弱网环境下优先保证不卡顿。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="num">01 / 秒开</span>
+          <h3>预加载与智能起播</h3>
+          <p>点击片名后先载入前十五秒关键帧，再无缝接上正片，等待感明显降低。播放器会在页面内直接铺开，不跳出当前浏览位置。</p>
+        </article>
+        <article class="feature">
+          <span class="num">02 / 记忆</span>
+          <h3>进度与字幕跨端同步</h3>
+          <p>手机看到一半，回到电视能从同一秒继续。字幕字号、亮度与音量偏好会保存到账号，换设备不用重新调整。</p>
+        </article>
+        <article class="feature">
+          <span class="num">03 / 画质</span>
+          <h3>多档清晰度自适应</h3>
+          <p>从流畅到 4K 提供多档码率，网络波动时自动降档不中断；横屏、投屏与全屏模式都能保留原有的画面比例。</p>
+        </article>
+        <article class="feature">
+          <span class="num">04 / 声音</span>
+          <h3>对白增强与夜间模式</h3>
+          <p>针对老片与纪录片，提供对白增强曲线；夜间观影时压低高频、保留人声，减少对家人休息的影响。</p>
+        </article>
+        <article class="feature">
+          <span class="num">05 / 检索</span>
+          <h3>标签与关键词双通道</h3>
+          <p>不确定片名时，可以按题材、时长、年代组合筛选；知道关键词时直接输入即可，结果会在输入过程中同步更新。</p>
+        </article>
+        <article class="feature">
+          <span class="num">06 / 陪伴</span>
+          <h3>合集连播与推荐续看</h3>
+          <p>系列剧自动勾选未看集数，纪实与动画支持按主题连播；首页会根据最近观看记录给出续看与相近片单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 内容品质 ================= -->
+  <section class="section" id="quality" aria-labelledby="quality-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">内容品质</span>
+        <h2 id="quality-title">片库不是堆数量，而是让人挑得出来</h2>
+        <p>天天看看影院的内容团队把「能看完」当作筛选标准：简介写清楚人物与情境，标签对齐真实题材，画质与音轨逐条核对，避免打开就失望。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:3rem">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=1000&q=65" alt="天天看看影院官网内容团队审片场景，屏幕前正在核对画质与音轨" width="1000" height="750" loading="lazy">
+        </div>
+        <div>
+          <h2>编辑把关：每部片子先过三道检查</h2>
+          <p>第一道看画质源文件，确认分辨率、帧率与音轨完整；第二道看内容标注，把题材、时长、适看人群写准确；第三道看播放链路，确保拖动进度条、切换清晰度都不出错。三道检查都通过，才会进入首页精选与分类列表。</p>
+          <p>对年代较久的作品，我们会额外做亮度与噪点修复，尽量保留原始颗粒质感，同时让暗部细节在手机屏幕上也看得清。这也是不少观众在天天看看影院官网反复回看老片的原因。</p>
+          <ul class="mini-list">
+            <li>标注真实时长与集数，避免点进去才发现是片花。</li>
+            <li>简介不夸大不剧透，先说情境再说亮点。</li>
+            <li>每季度清理失效源，保留完整可播放版本。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split split-reverse">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=65" alt="家庭客厅中观看天天看看影院影片的大屏投影画面，观众专注观影" width="1000" height="750" loading="lazy">
+        </div>
+        <div>
+          <h2>为不同场景准备合适的片单</h2>
+          <p>通勤路上适合二十五分钟一集的都市轻喜剧，周末下午适合纪实与家庭动画，深夜则更适合节奏缓慢的剧情长片。我们在分类里按场景补充标签，让选择变得省力。</p>
+          <p>如果家里有小朋友，可以优先查看动画与合家欢标签，这些片目都标注了适看年龄与是否有台词难度；如果是独自观影，可以选择对白增强与夜间模式，把声音调到舒服的位置。天天看看影院希望片库真正参与到日常安排里，而不用你花半小时在列表里打转。</p>
+          <ul class="mini-list">
+            <li>通勤片单：单集不超过三十分钟的轻喜剧与单元剧。</li>
+            <li>周末片单：纪实、家庭动画与可连播的完整剧集。</li>
+            <li>深夜片单：节奏克制、画面安静的剧情长片。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 数据 ================= -->
+  <section class="section section-alt" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">片库概况</span>
+        <h2 id="data-title">持续更新中的影视资源体系</h2>
+        <p>以下为近期统计口径下的片库概览，数据随上新与整理持续变化，用于说明内容覆盖的广度与整理力度。</p>
+      </div>
+      <div class="stats-band">
+        <div><strong>18,600+</strong><span>在架影视条目</span></div>
+        <div><strong>120+</strong><span>每日上新与补源</span></div>
+        <div><strong>3,200+</strong><span>纪实与动画条目</span></div>
+        <div><strong>98.6%</strong><span>播放链路可用率</span></div>
+        <div><strong>4.7 / 5</strong><span>观影体验满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 影讯动态 ================= -->
+  <section class="section" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影讯动态</span>
+        <h2 id="news-title">最近的片库整理与上线信息</h2>
+        <p>记录片库更新、修复计划与专题策划，帮助常来天天看看影院的观众了解接下来会看到什么。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026 / 12 / 01</time>
+          <h3>冬季纪实专题上线</h3>
+          <p>围绕山线、海岸与城市夜班三个方向整理纪实片单，共补入四十二部作品，其中十一部完成 4K 修复与音轨重制。</p>
+          <a class="news-link" href="#films">查看片单入口 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-24">2026 / 11 / 24</time>
+          <h3>播放器夜间模式优化</h3>
+          <p>新版对白增强曲线在低音量下更清晰，同时降低高频刺耳感，夜间观影时的舒适度反馈明显提升。</p>
+          <a class="news-link" href="#play">了解观影体验 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-15">2026 / 11 / 15</time>
+          <h3>系列剧连播逻辑调整</h3>
+          <p>剧集条目现在会自动标记未看集数，看完一集后给出下一集入口，长剧集的追更路径更清楚。</p>
+          <a class="news-link" href="#films">查看剧集标签 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-06">2026 / 11 / 06</time>
+          <h3>失效片源季度清理完成</h3>
+          <p>本季度清理失效片源三百余条，并补入替代版本，所有涉及条目均已重新核对时长与画质信息。</p>
+          <a class="news-link" href="#quality">了解审片标准 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-28">2026 / 10 / 28</time>
+          <h3>动画与合家欢标签细化</h3>
+          <p>动画片目新增适看年龄与台词难度两项标注，方便家长按孩子的年龄与理解程度挑选。</p>
+          <a class="news-link" href="#films">筛选动画内容 →</a>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-19">2026 / 10 / 19</time>
+          <h3>首页推荐引入场景标签</h3>
+          <p>根据通勤、周末与深夜三类时段重新组织推荐位，减少在列表中反复翻找的时间。</p>
+          <a class="news-link" href="#play">查看检索方式 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 常见问题 ================= -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于天天看看影院官网的使用说明</h2>
+        <p>整理观众最常问到的几个问题，涉及访问方式、画质选择、片源更新与账号记忆，读完可以更快上手。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天天看看影院官网支持哪些设备访问？</button>
+          <div class="faq-a">支持手机、平板、桌面浏览器与电视投屏等九种终端。页面采用流式布局，窄屏下会自动调整为单列结构，横屏与全屏播放时保持原有画面比例。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库更新频率是怎样的？</button>
+          <div class="faq-a">片库每日更新与补源合计约一百二十条，覆盖新上线作品、补充集数与修复版本。每条更新都会核对时长与画质信息，失效片源按季度集中清理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">画质会自动切换吗？</button>
+          <div class="faq-a">播放器默认开启清晰度自适应，网络波动时自动降档保证不中断；也可以手动锁定流畅、高清或 4K 档位。已观看的进度与字幕偏好会保存到账号，跨设备可继续。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何准确找到想看的片子？</button>
+          <div class="faq-a">可以同时在搜索框输入片名或关键词，并配合剧情、剧集、纪实、动画、动作等标签缩小范围。筛选结果实时更新，片名与题材信息会同时参与匹配。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些老片看起来更有颗粒感？</button>
+          <div class="faq-a">老片修复以保留原始质感为前提，主要提升暗部细节与亮度一致性，不做过度的降噪与锐化。这样在手机小屏上也能看清人物表情与场景层次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到片源无法播放怎么办？</button>
+          <div class="faq-a">可以先刷新页面或切换清晰度档位；若仍然异常，请通过底部的反馈入口提交片名与大致时间，内容团队会在核实后安排补源或替换版本。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 行动区 ================= -->
+  <section class="section" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">今晚的片子，从片库里挑一部就好</h2>
+          <p>天天看看影院官网把选择变简单：清晰的分类、靠谱的画质、稳定的播放。把想看的先收藏，再慢慢安排时间。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#films">前往片库</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>天天看看影院官网</h4>
+        <p class="brand-line">天天看看影院是一个专注于高清影视资源的在线观影平台，持续整理电影、剧集、纪实与动画内容，强调画质、流畅度与信息准确，让每一次打开页面都能更快进入正片。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#films">片库精选</a></li>
+          <li><a href="#play">观影体验</a></li>
+          <li><a href="#quality">内容品质</a></li>
+          <li><a href="#news">影讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#films">剧情长片</a></li>
+          <li><a href="#films">系列剧集</a></li>
+          <li><a href="#films">纪实专题</a></li>
+          <li><a href="#films">家庭动画</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button type="button" id="feedbackBtn" style="color:inherit">反馈建议</button></li>
+          <li><button type="button" id="copyBtn" style="color:inherit">复制本页链接</button></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天天看看影院官网 · 在线观影与高清影视资源整理</span>
+      <span>内容仅供观影信息参考 · 页面数据统计截至 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlg-head">
+    <h3 id="dlgTitle">反馈建议</h3>
+    <button class="dlg-close" type="button" id="dlgClose" aria-label="关闭对话框">✕</button>
+  </div>
+  <form class="dlg-body" id="dlgForm">
+    <p id="dlgText">遇到无法播放、信息有误或片目缺失，都可以在这里说明，我们会逐条核对片源。</p>
+    <label for="fb-film">涉及的片名</label>
+    <input id="fb-film" type="text" placeholder="例如：雨季过后" required>
+    <label for="fb-type">问题类型</label>
+    <select id="fb-type">
+      <option>无法播放 / 加载慢</option>
+      <option>片目信息有误</option>
+      <option>希望增加的内容</option>
+      <option>其他建议</option>
+    </select>
+    <label for="fb-detail">补充说明</label>
+    <textarea id="fb-detail" placeholder="请描述具体现象，例如清晰度档位、发生时间等。" required></textarea>
+    <div class="dlg-foot">
+      <button class="btn btn-ghost" type="button" id="dlgCancel">取消</button>
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', function(){
+    updateActive();
+    totop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  updateActive();
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast'), toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var qInput = document.getElementById('q');
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchTag = activeTag === '全部' || tag === activeTag;
+      var matchKw = !kw || text.toLowerCase().indexOf(kw) > -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(!shown){
+      resultNote.innerHTML = '没有匹配 <b>' + (kw || activeTag) + '</b> 的内容，请更换关键词或切换标签再试。';
+    }else{
+      resultNote.innerHTML = '当前共展示 <b>' + shown + '</b> 部精选内容' + (kw ? '，关键词「' + kw + '」' : '') + '，可按标签或关键词继续筛选。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('qBtn').addEventListener('click', function(){
+    applyFilter();
+    toast(qInput.value.trim() ? '已按关键词筛选片库' : '已显示全部精选内容');
+  });
+  qInput.addEventListener('input', applyFilter);
+  qInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+  applyFilter();
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      b.textContent = on ? n - 1 : n + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.querySelector('span').textContent = on ? '♡' : '♥';
+      toast(on ? '已取消想看' : '已加入想看列表');
+    });
+  });
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      toast(on ? '已取消收藏' : '已收藏该片目');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'天天看看影院官网', text:'高清影视资源随手看，好片不等待。', url:url})
+        .then(function(){ toast('已调起分享面板'); }, function(){});
+    }else{
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('分享链接已复制，可粘贴给好友'); });
+      }else{
+        toast('可复制浏览器地址栏链接分享给好友');
+      }
+    }
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  var dlg = document.getElementById('dlg');
+  var dlgTitle = document.getElementById('dlgTitle');
+  var dlgText = document.getElementById('dlgText');
+  var dlgForm = document.getElementById('dlgForm');
+  function openDlg(title, text){
+    dlgTitle.textContent = title;
+    dlgText.textContent = text;
+    if(typeof dlg.showModal === 'function'){ dlg.showModal(); }
+    else { dlg.setAttribute('open',''); }
+  }
+  function closeDlg(){
+    if(typeof dlg.close === 'function'){ dlg.close(); }
+    else { dlg.removeAttribute('open'); }
+  }
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    openDlg('反馈建议','遇到无法播放、信息有误或片目缺失，都可以在这里说明，我们会逐条核对片源。');
+  });
+  document.getElementById('dlgClose').addEventListener('click', closeDlg);
+  document.getElementById('dlgCancel').addEventListener('click', closeDlg);
+  dlg.addEventListener('click', function(e){ if(e.target === dlg) closeDlg(); });
+  dlgForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeDlg();
+    dlgForm.reset();
+    toast('反馈已提交，感谢你的说明');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var totop = document.getElementById('totop');
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
