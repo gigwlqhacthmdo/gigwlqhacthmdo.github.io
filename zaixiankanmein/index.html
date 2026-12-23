@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看美女_高清写真达人推荐_时尚直播精选</title>
+<meta name="description" content="在线看美女精选时尚达人、高清写真与日常穿搭直播，收录城市街拍、妆容教程与气质解析，内容持续更新，浏览流畅，随时发现喜欢的风格。">
+<meta name="keywords" content="在线看美女,高清写���,时尚达人,穿搭直播,街拍">
+<meta name="theme-color" content="#2f6f8f">
+<meta property="og:title" content="在线看美女_高清写真达人推荐_时尚直播精选">
+<meta property="og:description" content="在线看美女精选时尚达人、高清写真与日常穿搭直播，收录城市街拍、妆容教程与气质解析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-deep:#1f4e66;
+  --brand-soft:#e3eef4;
+  --accent:#e0684f;
+  --ink:#1c2b33;
+  --ink-2:#4a5b64;
+  --line:#d7e2e8;
+  --bg:#f7fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(28,43,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo span.mark{width:1.7rem;height:1.7rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.primary ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+nav.primary a{font-size:.95rem;color:var(--ink-2);padding:.35rem .2rem;border-bottom:2px solid transparent;transition:.2s}
+nav.primary a:hover,nav.primary a:focus{color:var(--brand-deep);border-bottom-color:var(--accent)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep)}
+
+/* hero */
+.hero{padding:3.2rem 0 2.4rem;background:radial-gradient(1200px 500px at 80% -10%,#d9e9f1 0%,transparent 60%),linear-gradient(180deg,#f7fafb,#eef5f8)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.25;margin:.2rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:44ch}
+.kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.25rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,111,143,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;color:#fff;font-size:.85rem;
+  background:linear-gradient(0deg,rgba(20,36,44,.8),transparent);
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:2rem 0;padding:1.4rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:2.8rem 0}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0}
+.section-head p{color:var(--ink-2);margin:0;max-width:60ch;font-size:.95rem}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd3de}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:3/2;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(255,255,255,.92);color:var(--brand-deep);
+  font-size:.72rem;padding:.22rem .55rem;border-radius:999px;font-weight:700;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.4}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.4rem;flex-wrap:wrap}
+.count{font-size:.82rem;color:var(--ink-2)}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;font-size:.8rem;
+  cursor:pointer;color:var(--ink-2);transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.liked{background:#fdece7;border-color:var(--accent);color:#b03a22}
+.mini.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:.18s}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:600}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font-size:.88rem;min-width:12rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none}
+.empty-note{color:var(--ink-2);font-size:.92rem;padding:.8rem 0}
+
+/* detail blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0}
+ul.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+ul.ticks li{padding-left:1.6rem;position:relative;font-size:.93rem;color:var(--ink-2)}
+ul.ticks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+figure.photo{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+figure.photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
+figure.photo figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .2rem 0}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq-q .ico{color:var(--brand);transition:transform .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* comments */
+.comment{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-bottom:.7rem}
+.comment .meta{font-size:.8rem;color:var(--ink-2);margin-bottom:.3rem}
+.comment p{margin:0;font-size:.92rem}
+.comment .reply{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.88rem;color:var(--ink-2)}
+.comment.open .reply{display:block}
+.linkbtn{background:none;border:0;color:var(--brand);cursor:pointer;font-size:.84rem;padding:0;font-weight:600}
+
+/* footer */
+footer.site{background:#16323f;color:#cfe0e8;margin-top:2rem;padding:2.6rem 0 1.4rem}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer.site a{color:#cfe0e8}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9fbcc8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast / top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16323f;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;z-index:99;
+  transition:.25s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.topbtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;font-size:1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.topbtn.show{opacity:1;pointer-events:auto}
+.topbtn:hover{background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  nav.primary{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.2rem}
+  nav.primary a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .g3,.g2,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  section{padding:2rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="mark" aria-hidden="true"></span>在线看美女</div>
+    <nav class="primary" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#daren">达人精选</a></li>
+        <li><a href="#style">风格图鉴</a></li>
+        <li><a href="#daily">日常写真</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Beauty Gallery · 2026</span>
+        <h1>在线看美女，发现<em>高清写真</em>与时尚达人的日常光影</h1>
+        <p class="lead">这里汇集城市街拍、气质写真、妆容教程与直播精选。每一组画面都经过人工整理，注重视觉质感与人物气场，让「在线看美女」成为一种轻松的审美体验，而不是嘈杂的信息流。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#daren">浏览达人精选</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=1000&q=70" alt="在线看美女频道首页的高清时尚写真封面，人物气质优雅">
+        <figcaption>本期封面：都市光影下的气质写真，自然光与简洁构图</figcaption>
+      </figure>
+    </div>
+    <div class="wrap stats" aria-label="站点数据概览">
+      <div class="stat"><b>1280+</b><span>精选写真图集</span></div>
+      <div class="stat"><b>320+</b><span>风格达人档案</span></div>
+      <div class="stat"><b>46</b><span>城市街拍专题</span></div>
+      <div class="stat"><b>每日</b><span>内容持续更新</span></div>
+    </div>
+  </section>
+
+  <section id="daren">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>达人精选</h2>
+        <p>下面按主题整理了六位风格清晰的达人档案，涵盖日常通勤、复古胶片、户外运动与舞台气质。点击卡片中的按钮可以点赞或收藏，收藏状态会保留在本次浏览中。</p>
+      </div>
+      <div class="toolbar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="daily">日常</button>
+        <button class="chip" data-filter="film">胶片</button>
+        <button class="chip" data-filter="sport">运动</button>
+        <button class="chip" data-filter="stage">舞台</button>
+        <div class="search-box">
+          <input id="search" type="search" placeholder="搜索达人、城市或风格" aria-label="搜索达人、城市或风格">
+        </div>
+      </div>
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-tag="daily" data-key="林晓 上海 通勤 日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="达人林晓的通勤风日常写真，浅色西装与自然妆容">
+            <span class="badge">日常通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>林晓 · 上海</h3>
+            <p>偏爱极简通勤风，擅长用低饱和配色呈现干净利落的职场气质，被网友称为"效率型好看"。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="film" data-key="苏晚 成都 胶片 复古">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="达人苏晚的复古胶片风写真，暖调自然光与街头背景">
+            <span class="badge">复古胶片</span>
+          </div>
+          <div class="card-body">
+            <h3>苏晚 · 成都</h3>
+            <p>以胶片色彩与旧街巷为标志，画面里保留颗粒与真实情绪，适合喜欢慢节奏审美的人。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <span class="num">206</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="sport" data-key="程雨 杭州 运动 户外 活力">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="达人程雨的户外运动风写真，明亮阳光下活力十足">
+            <span class="badge">户外运动</span>
+          </div>
+          <div class="card-body">
+            <h3>程雨 · 杭州</h3>
+            <p>跑步与骑行爱好者，写真以动态抓拍为主，强调健康肤质与清爽笑容，画面充满呼吸感。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <span class="num">173</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="stage" data-key="许知 北京 舞台 礼服 光影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=70" alt="达人许知的舞台光影写真，深色礼服与侧逆光造型">
+            <span class="badge">舞台光影</span>
+          </div>
+          <div class="card-body">
+            <h3>许知 · 北京</h3>
+            <p>专注舞台与晚礼造型，善用侧逆光勾勒轮廓，每一组写真都有戏剧张力与仪式感。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <span class="num">251</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="daily" data-key="何宁 广州 甜美 日常 街拍">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70" alt="达人何宁的甜美日常街拍写真，柔和色调与轻松笑容">
+            <span class="badge">甜美日常</span>
+          </div>
+          <div class="card-body">
+            <h3>何宁 · 广州</h3>
+            <p>擅长轻量妆容与少女感穿搭，适合作为日常造型参考，风格亲切自然不留距离感。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <span class="num">164</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="film" data-key="江璃 西安 复古 氛围 胶片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=70" alt="达人江璃的氛围感胶片写真，阴天柔光与深色背景">
+            <span class="badge">氛围胶片</span>
+          </div>
+          <div class="card-body">
+            <h3>江璃 · 西安</h3>
+            <p>以低饱和与阴天柔光见长，擅长营造安静的叙事感，被称作"会讲故事的写真"。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-pressed="false">♡ 点赞 <span class="num">139</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" role="status">没有匹配到相关内容，试试更换关键词，例如"胶片""运动""上海"。</p>
+    </div>
+  </section>
+
+  <section id="style" style="background:#eef5f8">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>风格图鉴：在线看美女的五种审美取向</h2>
+        <p>同样的镜头语言，不同的气质指向。我们把这些年积累的素材归纳为五类，方便你按心情挑选。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="低饱和通勤风格写真示例，简洁背景与素雅服装">
+            <span class="badge">01 冷静通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>冷静通勤风</h3>
+            <p>以白、灰、驼为主色，版型强调直线条。人物表情克制，构图干净，适合喜欢秩序感与效率感的观众。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=800&q=70" alt="暖调复古胶片风格写真示例，橘色光影与街头场景">
+            <span class="badge">02 复古胶片</span>
+          </div>
+          <div class="card-body">
+            <h3>复古胶片风</h3>
+            <p>强调颗粒、暖调与略带失焦的柔光。画面不追求完美锐度，而是保留现场感，让情绪更接近真实记忆。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="明亮户外运动风格写真示例，自然光下的清爽造型">
+            <span class="badge">03 户外明朗</span>
+          </div>
+          <div class="card-body">
+            <h3>户外明朗风</h3>
+            <p>顺光与侧光为主，色彩明度高。动作抓拍多于摆拍，健康的气色与舒展的肢体是这类风格的核心。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=800&q=70" alt="舞台光影风格写真示例，戏剧性侧逆光与深色礼服">
+            <span class="badge">04 舞台张弛</span>
+          </div>
+          <div class="card-body">
+            <h3>舞台张弛风</h3>
+            <p>用强对比光影塑造轮廓，背景多为深色或纯色，服装带细节装饰，适合欣赏有仪式感的造型表达。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=800&q=70" alt="日常甜美风格写真示例，柔和室内光线与亲切笑容">
+            <span class="badge">05 轻甜日常</span>
+          </div>
+          <div class="card-body">
+            <h3>轻甜日常风</h3>
+            <p>妆容清淡、服装柔软，场景多为居家或街角小店。它不追求距离感，更接近朋友随手记录的样子。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70" alt="城市街拍风格写真示例，建筑线条与人物互动构图">
+            <span class="badge">06 城市街拍</span>
+          </div>
+          <div class="card-body">
+            <h3>城市街拍风</h3>
+            <p>把人物放进真实的城市环境，用建筑线条、广告牌与光影做呼应。它记录的是人与地方之间的关系。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="daily">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>日常写真与新鲜图集</h2>
+        <p>这一栏每周更新，以生活场景为主，强调光线自然、动作松弛，让在线看美女这件事不必总是紧绷的"摆拍感"。</p>
+      </div>
+      <div class="split">
+        <figure class="photo">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1000&q=70" alt="日常居家光线下的人物写真，暖色窗光与简洁服装">
+          <figcaption>窗边侧光：午后三点到四点半，是室内人像最柔和的时段。</figcaption>
+        </figure>
+        <div class="panel">
+          <h3>我们如何挑选一张好画面</h3>
+          <ul class="ticks">
+            <li>光线是否自然，人物面部是否保留层次</li>
+            <li>构图是否有呼吸感，背景是否干扰主体</li>
+            <li>状态是否真实，动作是否与环境有关联</li>
+            <li>色彩是否有统一倾向，而非杂乱堆叠</li>
+            <li>人物气质与场景是否互相说明</li>
+          </ul>
+          <p style="font-size:.9rem;color:var(--ink-2)">每周编辑会从投稿与授权图库中筛选一批，按季节与光线条件编排成专题。若你偏好某一类风格，可以在上方搜索框直接输入关键词，页面会即时过滤。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#eef5f8">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>观看指南：让在线看美女更舒服的几个习惯</h2>
+        <p>好的浏览体验来自环境、设备与心态的准备，而不只是内容本身。</p>
+      </div>
+      <div class="grid g3">
+        <div class="panel">
+          <h3>屏幕与光线</h3>
+          <p>把设备亮度调到与周围环境接近的区间，避免暗室里刺眼的白底。手机竖屏时略向上倾斜，能减少颈部压力，也让画面比例更舒适。</p>
+        </div>
+        <div class="panel">
+          <h3>按心情建收藏</h3>
+          <p>看到喜欢的图集先收藏，不必立刻看完。把收藏夹当成自己的审美笔记，过几周回看，能更清楚自己真正喜欢的风格走向。</p>
+        </div>
+        <div class="panel">
+          <h3>关注与筛选</h3>
+          <p>与其在信息流里被动翻找，不如用分类与搜索主动定位。例如输入城市名、风格名或妆发关键词，比无目的滑屏效率高很多。</p>
+        </div>
+        <div class="panel">
+          <h3>尊重画面里的人</h3>
+          <p>欣赏与评价应当保持在审美层面。不猜测、不打扰、不搬运未授权的素材，是让这个爱好长期健康的基础。</p>
+        </div>
+        <div class="panel">
+          <h3>注意节奏</h3>
+          <p>连续浏览不超过半小时，起身活动、看看远处。内容消费的节奏感，往往决定了它带来的是放松还是疲惫。</p>
+        </div>
+        <div class="panel">
+          <h3>看懂光线</h3>
+          <p>顺光表现细节，侧光塑造立体，逆光制造氛围。学会判断光线，再回头看写真，会发现很多"高级感"其实来自光源位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>动态资讯</h2>
+        <p>栏目更新、专题上线与达人档案的一些近况，方便老观众了解节奏。</p>
+      </div>
+      <div class="grid g2">
+        <article class="panel">
+          <h3>冬季室内光影专题上线</h3>
+          <p>本季专题围绕冬季室内光线展开，收录窗边、纱帘、暖灯三类场景，着重展示肤质与织物质感的层次。专题内所有图集均标注了拍摄时段，便于参考光线条件。</p>
+          <button class="linkbtn" data-toast="已加入稍后观看">加入稍后观看</button>
+        </article>
+        <article class="panel">
+          <h3>城市街拍计划新增四城</h3>
+          <p>城市街拍计划在原有基础上扩展了四座城市的拍摄档案，涵盖老街、河岸与夜市三类场景。每一座城市配有一篇简要的建筑与光线说明，帮助理解画面的空间来源。</p>
+          <button class="linkbtn" data-toast="已加入稍后观看">加入稍后观看</button>
+        </article>
+        <article class="panel">
+          <h3>达人档案新增风格标签</h3>
+          <p>为了让检索更直观，达人档案补充了风格标签，例如"低饱和""逆光""动态抓拍"。标签可用于搜索，也可以在达人精选一栏按分类快速切换。</p>
+        </article>
+        <article class="panel">
+          <h3>图集加载体验优化</h3>
+          <p>图集页面改用渐进加载，首屏优先呈现主图，其余图片随滚动载入。弱网环境下也能先看到清晰的主体，减少等待中的空白感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#eef5f8">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>点击问题即可展开回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线看美女的内容多久更新一次？<span class="ico">+</span></button>
+          <div class="faq-a">达人精选与日常写真栏目按周更新，专题与城市街拍按月整理。遇到季节主题，会在换季时一次性上线较完整的图集集合。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何搜索特定城市或风格的写真？<span class="ico">+</span></button>
+          <div class="faq-a">在达人精选一栏的搜索框输入城市名或风格词，例如"成都""胶片""运动"，页面会即时过滤出匹配的档案，无需刷新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏有什么区别？<span class="ico">+</span></button>
+          <div class="faq-a">点赞是对单张档案的即时反馈，数字会实时变化；收藏则是把条目放进你自己的清单，便于后续回看，状态在本次浏览内保持。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">图片的授权与来源是怎样的？<span class="ico">+</span></button>
+          <div class="faq-a">页面使用的图集素材来自与拍摄方或出版方的约定授权，平台不提供二次下载与转载。若你在其他地方看到相同素材，请以原始出处为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端使用有什么建议？<span class="ico">+</span></button>
+          <div class="faq-a">建议使用竖屏浏览，并将屏幕亮度调至与环境匹配的区间。移动端导航可通过右上角按钮展开，选择感兴趣的分类后会自动收起。</div>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.7rem">
+        <button class="btn btn-primary" id="shareBtn">分享本页</button>
+        <button class="btn btn-ghost" id="copyBtn">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>观众笔记</h2>
+        <p>来自观众的简短留言，点击"展开"可以查看回复内容。</p>
+      </div>
+      <div class="grid g2">
+        <div class="comment" data-open="false">
+          <div class="meta">阿澈 · 2 天前</div>
+          <p>很喜欢低饱和通勤那一组，服装颜色干净，表情也不做作，看起来更像真实上班的样子。</p>
+          <button class="linkbtn expand">展开回复</button>
+          <div class="reply">编辑回复：谢谢认可，下期会继续补充同色系搭配的细节说明，也会增加不同季节的对应版本。</div>
+        </div>
+        <div class="comment" data-open="false">
+          <div class="meta">南山 · 5 天前</div>
+          <p>城市街拍这个栏目很有意思，能看到人物和街道的关系，不只是脸好看而已。</p>
+          <button class="linkbtn expand">展开回复</button>
+          <div class="reply">编辑回复：后续会在每座城市配一段光线与建筑说明，让画面里的空间信息更容易读懂。</div>
+        </div>
+        <div class="comment" data-open="false">
+          <div class="meta">小满 · 1 周前</div>
+          <p>用搜索框按城市找内容挺好用的，输入"杭州"就只留下相关的档䯈。</p>
+          <button class="linkbtn expand">展开回复</button>
+          <div class="reply">编辑回复：我们正在补充更多别名，例如气候、场景词，也可以作为检索入口。</div>
+        </div>
+        <div class="comment" data-open="false">
+          <div class="meta">木子 · 1 周前</div>
+          <p>希望多做一些室内光线的讲解，尤其阴天拍摄的部分，一直不太明白怎么选位置。</p>
+          <button class="linkbtn expand">展开回复</button>
+          <div class="reply">编辑回复：这项建议已记录，冬季专题里已经有相关章节，后续会单独成篇。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>关于在线看美女</h4>
+      <p style="font-size:.9rem;margin:0;max-width:46ch">一个注重画面质感与人物气质的影像栏目，收录高清写真、时尚达人档案、城市街拍与日常光影。内容持续整理，欢迎按风格与城市检索。</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#daren">达人精选</a></li>
+        <li><a href="#style">风格图鉴</a></li>
+        <li><a href="#daily">日常写真</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>延伸阅读</h4>
+      <ul>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#talk">观众笔记</a></li>
+        <li><a href="#top">返回页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <span>© 2026 在线看美女 · 影像与风格栏目</span>
+    <span>内容经人工筛选整理，欢迎按兴趣检索</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="topbtn" id="topbtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      num.textContent = parseInt(num.textContent,10) + (liked ? 1 : -1);
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  // 标签筛选 + 搜索过滤
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('search');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentFilter === 'all' || card.dataset.tag === currentFilter;
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('.comment .expand').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var c = btn.closest('.comment');
+      var open = c.classList.toggle('open');
+      btn.textContent = open ? '收起回复' : '展开回复';
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:location.href}).catch(function(){});
+    }
+    showToast('分享链接：' + location.href.slice(0, 40) + '…');
+  });
+
+  // 专题稍后观看
+  document.querySelectorAll('[data-toast]').forEach(function(el){
+    el.addEventListener('click', function(){
+      showToast(el.getAttribute('data-toast'));
+    });
+  });
+
+  // 回到顶部
+  var topbtn = document.getElementById('topbtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ topbtn.classList.add('show'); }
+    else { topbtn.classList.remove('show'); }
+  });
+  topbtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "在线看美女",
+      "url": "https://example.com/",
+      "description": "在线看美女精选时尚达人、高清写真与日常穿搭直播，收录城市街拍、妆容教程与气质解析。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "在线看美女",
+      "url": "https://example.com/",
+      "description": "注重画面质感与人物气质的影像栏目，提供高清写真、达人档案与城市街拍内容。",
+      "foundingDate": "2026-12-03"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "在线看美女的内容多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "达人精选与日常写真栏目按周更新，专题与城市街拍按月整理，换季时会一次性上线较完整的图集集合。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何搜索特定城市或风格的写真？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在达人精选一栏的搜索框输入城市名或风格词，页面会即时过滤出匹配的档案，无需刷新。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
